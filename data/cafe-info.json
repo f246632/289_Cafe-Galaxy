@@ -1,0 +1,57 @@
+{
+  "name": "Cafe Galaxy",
+  "tagline": "Eine zeitlose Atmosphäre im Herzen von Berlin",
+  "tagline_en": "A Timeless Atmosphere in the Heart of Berlin",
+  "description_de": "Cafe Galaxy bietet eine entspannte und angenehme Atmosphäre mit Live-Fußball und kreativen Cocktails, die die Sinne verzaubern. Im Zentrum Berlins gelegen, ist unser Café der perfekte Ort für unvergessliche Abende mit Freunden.",
+  "description_en": "Cafe Galaxy offers a relaxed and pleasant atmosphere with live football and creative cocktails that enchant the senses. Located in the center of Berlin, our cafe is the perfect place for unforgettable evenings with friends.",
+  "contact": {
+    "address": "Brunsbütteler Damm 266, 13591 Berlin, Deutschland",
+    "phone": "+49 30 235 839 83",
+    "email": "info@cafe-galaxy.de",
+    "website": "https://cafe-galaxy.de"
+  },
+  "hours": {
+    "monday": "12:00 - 04:00",
+    "tuesday": "12:00 - 04:00",
+    "wednesday": "12:00 - 04:00",
+    "thursday": "12:00 - 04:00",
+    "friday": "12:00 - 04:00",
+    "saturday": "12:00 - 04:00",
+    "sunday": "12:00 - 04:00"
+  },
+  "features": [
+    {
+      "icon": "coffee",
+      "title": "Qualitätskaffee",
+      "title_en": "Quality Coffee",
+      "description": "Frisch gebrühter Kaffee aus besten Bohnen"
+    },
+    {
+      "icon": "cocktail",
+      "title": "Kreative Cocktails",
+      "title_en": "Creative Cocktails",
+      "description": "Die besten Cocktails in Berlin"
+    },
+    {
+      "icon": "tv",
+      "title": "Live Fußball",
+      "title_en": "Live Football",
+      "description": "Alle wichtigen Spiele auf großer Leinwand"
+    },
+    {
+      "icon": "atmosphere",
+      "title": "Entspannte Atmosphäre",
+      "title_en": "Relaxed Atmosphere",
+      "description": "Zeitloses Ambiente für unvergessliche Abende"
+    }
+  ],
+  "social_media": {
+    "facebook": "https://www.facebook.com/cafegalaxyberlin",
+    "instagram": "https://www.instagram.com/cafegalaxyberlin",
+    "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187323-d27360825-Reviews-Cafe_Galaxy-Berlin.html"
+  },
+  "maps": {
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cafe%20Galaxy&query_place_id=ChIJZXUSqIb4qEcRGnMaAQhRPUY",
+    "embed_url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2426.8!2d13.1684!3d52.5394!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a8e6a6b4125565%3A0x463d511101a1b31a!2sCafe%20Galaxy!5e0!3m2!1sen!2sde!4v1234567890"
+  }
+}

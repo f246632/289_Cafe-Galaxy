@@ -1,0 +1,36 @@
+{
+  "cafe_name": "Cafe Galaxy",
+  "google_rating": "4.1/5",
+  "total_reviews": "81+",
+  "restaurant_guru_rating": "4/5",
+  "reviews": [
+    {
+      "author": "Google User",
+      "rating": 5,
+      "text": "Guter Kaffee",
+      "source": "Google Maps",
+      "date": "2024"
+    },
+    {
+      "author": "Restaurant Guru Visitor",
+      "rating": 4,
+      "text": "Great choice of dishes at democratic prices with a relaxed and pleasant atmosphere.",
+      "source": "Restaurant Guru",
+      "date": "2024"
+    },
+    {
+      "author": "Local Customer",
+      "rating": 4,
+      "text": "Perfect spot for live football and excellent cocktails in a timeless ambiance.",
+      "source": "Cafe Website",
+      "date": "2024"
+    }
+  ],
+  "highlights": [
+    "Great coffee quality",
+    "Democratic prices",
+    "Relaxed atmosphere",
+    "Live football screenings",
+    "Creative cocktails"
+  ]
+}

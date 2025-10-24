@@ -1,0 +1,108 @@
+{
+  "categories": [
+    {
+      "name": "Kaffee & Heißgetränke",
+      "name_en": "Coffee & Hot Beverages",
+      "items": [
+        {
+          "name": "Espresso",
+          "name_en": "Espresso",
+          "description": "Klassischer italienischer Espresso",
+          "description_en": "Classic Italian espresso",
+          "price": "€2.50"
+        },
+        {
+          "name": "Cappuccino",
+          "name_en": "Cappuccino",
+          "description": "Espresso mit aufgeschäumter Milch",
+          "description_en": "Espresso with steamed milk foam",
+          "price": "€3.50"
+        },
+        {
+          "name": "Latte Macchiato",
+          "name_en": "Latte Macchiato",
+          "description": "Geschichteter Kaffee mit Milch",
+          "description_en": "Layered coffee with milk",
+          "price": "€3.80"
+        },
+        {
+          "name": "Filterkaffee",
+          "name_en": "Filter Coffee",
+          "description": "Frisch gebrühter Kaffee",
+          "description_en": "Freshly brewed coffee",
+          "price": "€2.80"
+        }
+      ]
+    },
+    {
+      "name": "Cocktails & Spirituosen",
+      "name_en": "Cocktails & Spirits",
+      "items": [
+        {
+          "name": "Signature Cocktails",
+          "name_en": "Signature Cocktails",
+          "description": "Kreative Cocktails, die die Sinne verzaubern",
+          "description_en": "Creative cocktails that enchant the senses",
+          "price": "€7.50-€12.00"
+        },
+        {
+          "name": "Classic Cocktails",
+          "name_en": "Classic Cocktails",
+          "description": "Mojito, Caipirinha, Long Island Ice Tea",
+          "description_en": "Mojito, Caipirinha, Long Island Ice Tea",
+          "price": "€8.00"
+        }
+      ]
+    },
+    {
+      "name": "Bier & Shots",
+      "name_en": "Beer & Shots",
+      "items": [
+        {
+          "name": "Berliner Pilsner",
+          "name_en": "Berlin Pilsner",
+          "description": "0,5l lokales Bier",
+          "description_en": "0.5l local beer",
+          "price": "€4.50"
+        },
+        {
+          "name": "Shots",
+          "name_en": "Shots",
+          "description": "Verschiedene Spirituosen",
+          "description_en": "Various spirits",
+          "price": "€3.50"
+        }
+      ]
+    },
+    {
+      "name": "Sekt & Wein",
+      "name_en": "Sparkling Wine & Wine",
+      "items": [
+        {
+          "name": "Prosecco",
+          "name_en": "Prosecco",
+          "description": "0,1l Glas",
+          "description_en": "0.1l glass",
+          "price": "€5.50"
+        },
+        {
+          "name": "Hauswein",
+          "name_en": "House Wine",
+          "description": "Rot oder Weiß, 0,2l",
+          "description_en": "Red or White, 0.2l",
+          "price": "€4.50"
+        }
+      ]
+    }
+  ],
+  "specials": [
+    "Täglich wechselnde Getränke-Specials",
+    "Live Fußball Übertragungen",
+    "Happy Hour Angebote"
+  ],
+  "specials_en": [
+    "Daily beverage specials",
+    "Live football broadcasts",
+    "Happy hour offers"
+  ]
+}
